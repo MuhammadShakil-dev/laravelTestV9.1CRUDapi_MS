@@ -8,26 +8,26 @@
 </p>
 
 ## laravelTestV9.1CRUDapi_MS
-This is a simple CRUD and API application using Laravel 9.1. It includes the following features:
-Laravel 9.1 CRUD Using bootstrap Form
-Laravel 9.1 CRUD Using bootstrap Modal
+This is a simple CRUD and API application using Laravel 9.1. It includes the following features: <br>
+Laravel 9.1 CRUD Using bootstrap Form <br>
+Laravel 9.1 CRUD Using bootstrap Modal <br>
 
-- [Laravel 9.1 CRUD Using AJAX]
-CRUD Using AJAX (Sample 1, 2, 3, 4)
-And also in Sample 2 have 
-Pagination and 
-Live Search
+- [Laravel 9.1 CRUD Using AJAX] <br>
+CRUD Using AJAX (Sample 1, 2, 3, 4) <br>
+And also in Sample 2 have  <br>
+Pagination and <br>
+Live Search<br>
 
-- [APIs Using Laravel 9.1]
-Test APIs Using Laravel 9
-RESTful APIs Using Laravel
+- [APIs Using Laravel 9.1] <br>
+Test APIs Using Laravel 9<br>
+RESTful APIs Using Laravel<br>
 
-- [RESTful APIs Laravel 9.1]
-Using
-1: ['middleware' => 'auth:sanctum']
-2: RESTful Get, Post, Update and Delete
-3: apiResource
-4: RESTful API File Upload and download
+- [RESTful APIs Laravel 9.1]<br>
+Using<br>
+1: ['middleware' => 'auth:sanctum']<br>
+2: RESTful Get, Post, Update and Delete<br>
+3: apiResource<br>
+4: RESTful API File Upload and download<br>
 
 
 
